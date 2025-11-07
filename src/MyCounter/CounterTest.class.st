@@ -14,9 +14,22 @@ CounterTest >> testCountIsSetAndRead [
 ]
 
 { #category : 'tests' }
+CounterTest >> testDecrement [ 
+	| c |
+	c := Counter new.
+	c count: 3; decrement; decrement.
+	self assert: c count equals: 1
+]
+
+{ #category : 'tests' }
 CounterTest >> testIncrement [ 
 	| c |
 	c := Counter new.
 	c count: 0; increment; increment.
 	self assert: c count equals: 2
+]
+
+{ #category : 'tests' }
+CounterTest >> testInitialize [
+	self assert: Counter new count equals: 0
 ]
