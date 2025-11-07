@@ -25,3 +25,17 @@ Counter >> count [
 Counter >> count: aNumber [
 	count := aNumber 
 ]
+
+{ #category : 'API' }
+Counter >> decrement [ 
+	"subtract one from the counter"
+
+	count := count - 1
+]
+
+{ #category : 'API' }
+Counter >> increment [ 
+	"add 1 to the counter"
+
+	count := count + 1
+]
